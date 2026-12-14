@@ -2,6 +2,14 @@
 
 **非官方三维观景短片 · 制作任务与视觉参考**
 
+## 第三阶段 · 北連絡橋街景精修
+
+走上北連絡橋，沿着二楼能去哪儿？穿过桥下的阴影，下一条街又在哪里？这次沿用第二阶段约 10 秒的无人镜头，拉开楼群前后的距离，让天桥通往沿街建筑，再把第二座桥后的路口接起来。
+
+**[下载第三阶段完整包 · 24.2 MiB](https://github.com/WiDeCourage/academy-city/releases/download/v1.2.0/AcademyCity_NorthLink_v3.zip)** · [原作与试拍对照](NorthLink_03/README.md) · [启动提示词](NorthLink_03/00_START.txt) · [v1.2.0 版本页](https://github.com/WiDeCourage/academy-city/releases/tag/v1.2.0)
+
+解压后从 `NorthLink_03/00_START.txt` 开始。包内有三页对照 PDF 和七张原尺寸截图。继续制作时请另存一份生成 `NorthLink.mp4` 的 Blender 工程。工程和试拍视频未随本包发布。
+
 ## 第二阶段 · 立体街区试拍
 
 从街面望出去，近处的天桥压低了视线。透过桥洞，还能看见下一座桥。等相机移出阴影，风机和远处的塔楼才从楼缝间显出来。
