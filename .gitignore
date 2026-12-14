@@ -1,0 +1,21 @@
+# 参考素材随版本压缩包分发，制作目录与渲染缓存留在本地。
+*.zip
+*.7z
+*.mp4
+*.mov
+*.blend[0-9]*
+*.exr
+*.tmp
+*.log
+*.pyc
+__pycache__/
+Screenings/
+Images/
+Baseline/
+Work/
+Delivery/
+renders/
+.env
+.env.*
+Thumbs.db
+.DS_Store
