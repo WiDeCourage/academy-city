@@ -2,6 +2,14 @@
 
 **非官方三维观景短片 · 制作任务与视觉参考**
 
+## 第四阶段 · 北連絡橋的六种画风
+
+同一条放学路，先从树下望向二楼阅览室，再抬头看向双桥和风机。六种美术方向各拍这两个机位，交回 **12 张静帧和可复渲的 Blender 工程**。选出两三个方向后再试动态。
+
+**[下载第四阶段完整包 · 31.1 MiB](https://github.com/WiDeCourage/academy-city/releases/download/v1.3.0/AcademyCity_NorthLink_v4.zip)** · [两处机位与六种画风](NorthLink_04/README.md) · [四页美术手册](NorthLink_04/02_BOARDS.pdf) · [启动提示词](NorthLink_04/00_START.txt) · [v1.3.0 版本页](https://github.com/WiDeCourage/academy-city/releases/tag/v1.3.0)
+
+解压后从 `NorthLink_04/00_START.txt` 开始。继续制作需要生成 `NorthLink03.mp4` 的第三阶段 Blender 工程。本次发布包含制作任务与参考资料，未附工程、完整试拍视频或待制作的十二张成片。
+
 ## 第三阶段 · 北連絡橋街景精修
 
 走上北連絡橋，沿着二楼能去哪儿？穿过桥下的阴影，下一条街又在哪里？这次沿用第二阶段约 10 秒的无人镜头，拉开楼群前后的距离，让天桥通往沿街建筑，再把第二座桥后的路口接起来。
