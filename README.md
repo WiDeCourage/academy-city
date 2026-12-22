@@ -1,67 +1,58 @@
-# 学园都市的夏日放学路
+# Academy City · North Link 04
 
-**非官方三维观景短片 · 制作任务与视觉参考**
+**[Download the Blender scene · 42.6 MiB](https://github.com/WiDeCourage/academy-city/releases/download/v1.4.0/NorthLink04.blend)**　·　[Camera test · 03 · 10 s](#camera-test)　·　[Render it yourself](#render-it-yourself)
 
-## 第四阶段 · 北連絡橋的六种画风
+![Late sunlight on the North Link footbridges, with wind turbines rising above the street.](NorthLink04.jpg)
 
-同一条放学路，先从树下望向二楼阅览室，再抬头看向双桥和风机。六种美术方向各拍这两个机位，交回 **12 张静帧和可复渲的 Blender 工程**。选出两三个方向后再试动态。
+*After the Sunshower · Frame 134 · Blender Cycles*
 
-**[下载第四阶段完整包 · 31.1 MiB](https://github.com/WiDeCourage/academy-city/releases/download/v1.3.0/AcademyCity_NorthLink_v4.zip)** · [两处机位与六种画风](NorthLink_04/README.md) · [四页美术手册](NorthLink_04/02_BOARDS.pdf) · [启动提示词](NorthLink_04/00_START.txt) · [v1.3.0 版本页](https://github.com/WiDeCourage/academy-city/releases/tag/v1.3.0)
+What does a city built around extraordinary science look like on an ordinary walk home from school?
 
-解压后从 `NorthLink_04/00_START.txt` 开始。继续制作需要生成 `NorthLink03.mp4` 的第三阶段 Blender 工程。本次发布包含制作任务与参考资料，未附工程、完整试拍视频或待制作的十二张成片。
+I’m building that walk in Blender with GPT-6.3 Astra, one street at a time. At North Link, a footbridge leads to a second-floor reading room. A second bridge is visible under the first. As the camera moves out of the shade, a turbine comes into view between the towers.
 
-## 第三阶段 · 北連絡橋街景精修
+## One street, six looks
 
-走上北連絡橋，沿着二楼能去哪儿？穿过桥下的阴影，下一条街又在哪里？这次沿用第二阶段约 10 秒的无人镜头，拉开楼群前后的距离，让天桥通往沿街建筑，再把第二座桥后的路口接起来。
+The six scenes share the street layout and the same camera move. I changed the lighting, materials and street details to see how far the mood could shift while the route stayed recognizable. Follow a single panel from one sheet to the next, or compare the six treatments at the same instant.
 
-**[下载第三阶段完整包 · 24.2 MiB](https://github.com/WiDeCourage/academy-city/releases/download/v1.2.0/AcademyCity_NorthLink_v3.zip)** · [原作与试拍对照](NorthLink_03/README.md) · [启动提示词](NorthLink_03/00_START.txt) · [v1.2.0 版本页](https://github.com/WiDeCourage/academy-city/releases/tag/v1.2.0)
+**01　Under the trees** · Frame 1 · 0.00 s · 24 mm
 
-解压后从 `NorthLink_03/00_START.txt` 开始。包内有三页对照 PDF 和七张原尺寸截图。继续制作时请另存一份生成 `NorthLink.mp4` 的 Blender 工程。工程和试拍视频未随本包发布。
+![Six views from the shade facing the curved windows of the reading room.](Overview_01.webp)
 
-## 第二阶段 · 立体街区试拍
+**02　Twin bridges and turbines** · Frame 134 · 5.54 s · 23.5 mm
 
-从街面望出去，近处的天桥压低了视线。透过桥洞，还能看见下一座桥。等相机移出阴影，风机和远处的塔楼才从楼缝间显出来。
+![The same six treatments farther down the street, facing both footbridges and the turbines.](Overview_02.webp)
 
-本轮只做一条街，交付 **8–12 秒无人出镜的三维运镜**和可复渲的 Blender 工程。用 27.87 秒的街景确定空间关系，用 30.30 秒的远景确定城市气质。
-
-**[下载第二阶段完整包 · 59.8 MB](https://github.com/WiDeCourage/academy-city/releases/download/v1.1.0/AcademyCity_Street_Study_v2.zip)** · [关键帧与参考索引](Street_Study/README.md) · [启动提示词](Street_Study/00_START.txt) · [v1.1.0 版本页](https://github.com/WiDeCourage/academy-city/releases/tag/v1.1.0)
-
-解压后打开 `Street_Study/`，先看 `03_Context_20-32.mp4`，再使用该目录下的 `00_START.txt`。根目录中的同名文件属于第一阶段。GitHub 自动生成的 `Source code` 压缩包缺少完整视频素材。
-
-## 第一阶段 · 观景短片
-
-一场太阳雨刚停。列车穿过站前高架，露出操场上方正在收拢的巨型仪器。放学的学生绕过清扫机，脚步都没停。
-
-> 对观众是科学奇观，对这里的学生只是一个普通的星期五。
-
-我们想重新想象《魔法禁书目录》《某科学的超电磁炮》里的学园都市。保留日本学区的日常尺度，把城市的材质、光影和运动做到接近高规格 3A 游戏 CG 的水准。上面的镜头只是一个提案，导演可以另选路线。
-
-### 开始第一阶段
-
-1. [下载完整任务包 · AcademyCity_Pilot_v1.zip](https://github.com/WiDeCourage/academy-city/releases/download/v1.0.0/AcademyCity_Pilot_v1.zip)（321.5 MiB），或到 [v1.0.0 版本页](https://github.com/WiDeCourage/academy-city/releases/tag/v1.0.0) 的 **Assets** 中选择同名文件。GitHub 自动生成的 `Source code (zip)` 只含仓库文件，缺少参考素材。
-2. 完整解压，打开 `AcademyCity_Pilot/03_DIRECTOR.pdf` 浏览视觉方向。在能访问本地 Blender 的客户端中打开整个 `AcademyCity_Pilot` 文件夹。
-3. 将 [启动提示词](00_START.txt) 的全文发给制作助手。若已有进度，先核对 `Work/STATUS.md` 和最后一份可打开的工程。
-
-### 第一阶段在线阅读
-
-| 文档 | 用途 |
+| Scene | What to look for |
 | --- | --- |
-| [制作任务书](01_MISSION.md) | 确认创作目标、镜头路线、画质标准和试拍经验 |
-| [看片指南](02_REFERENCES.md) | 查找 ATRIA 工程、动画录屏、概念图和三段旧试拍 |
-| [回传与验收](04_CHECKLIST.md) | 核对成片、三维场景、依赖、复渲和中断恢复 |
+| A · Indigo Summer | Cool blue shadows under the bridge against sunlit white towers. |
+| B · Street Survey | Water stains on the piers and patches of repaired asphalt. |
+| C · Pearl Transit | A narrow highlight along the silver trim of the curved windows. |
+| D · Day Market | Orange utility lines, black steel and awnings at street level. |
+| E · Last Loan | Warm reading-room windows above broken reflections on the wet road. |
+| F · After the Sunshower | Late sunlight catching the bridge rail and the last puddles. |
 
-本版保存制作委托和参考资料。目标交付为一支 **60–90 秒**的横屏短片（建议 75 秒、1080p、24 fps），以及 **Blender 5.2 可编辑、可复渲的街区工程**。本版尚未包含这两项成品。
+## Camera test
 
-### 第一阶段版本与校验
+[![A moving preview of the earlier North Link 03 street, approaching the first bridge.](NorthLink03.webp)](https://github.com/WiDeCourage/academy-city/releases/download/v1.4.0/NorthLink03.mp4)
 
-完整包共 30 个文件，包括 11 段视频、12 张图片、导演手册及制作文档。[校验清单](MANIFEST.sha256) 对应解压后的原始文件。在线版看片指南将素材链接改写为包内路径，便于在 GitHub 上阅读。
+**[Download the original MP4](https://github.com/WiDeCourage/academy-city/releases/download/v1.4.0/NorthLink03.mp4)** · 10 seconds · 1920 × 1080 · 24 fps · 31.5 MiB
 
-**AcademyCity_Pilot_v1.zip · SHA-256**
+This continuous shot is from **North Link 03**. It shows how the bridges overlap as the camera approaches. Version 04 revises the skyline and turbine scale and tests the six looks in stills.
 
-```text
-41b4edd78f6dac0207182e6682315a454787104ad3ca49dfabb041a596d4a88f
-```
+## Render it yourself
 
-## 素材使用
+1. Open [NorthLink04.blend](https://github.com/WiDeCourage/academy-city/releases/download/v1.4.0/NorthLink04.blend) in **Blender 5.2 LTS** (5.2.5 recommended). All 26 textures are packed into the file.
+2. In the **Scene** menu, choose **A** through **F**. To reproduce the opening image, choose **F | After the Sunshower**.
+3. Set the timeline to frame **1** or **134** and press **F12**. Each view renders at 1920 × 1080 in Cycles.
 
-任务包中含第三方录屏、截图和同好会样片，供创作研究与对照。请勿直接使用参考音画作为成片内容。第三方素材的权利归原权利人所有。
+The scene named **00 | Common Scale** holds the base geometry and camera. Many objects share mesh data across looks. Make a mesh single-user before changing its shape in just one scene.
+
+## Beyond the second bridge
+
+The next test is to turn the corner and look back. Can I extend the street into the next block while keeping the upper walkways connected, the skyline consistent and the existing shots intact? I’ll check the route from new viewpoints and re-render these same two frames after each extension.
+
+---
+
+*学园都市的夏日放学路 · 北連絡橋*
+
+An independent, unofficial 3D study inspired by *A Certain Magical Index* and *A Certain Scientific Railgun*. The original works belong to their respective rights holders.
